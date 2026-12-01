@@ -1,0 +1,26 @@
+[
+  {
+    "question": "How long does shipping take?",
+    "answer": "Standard shipping takes 3-5 business days. Express shipping takes 1-2 business days. Orders placed before 2 PM ship the same day."
+  },
+  {
+    "question": "What is the return policy?",
+    "answer": "Items can be returned within 30 days of delivery if they are unused and in original packaging. Refunds go back to the original payment method within 5-7 business days after we receive the item."
+  },
+  {
+    "question": "How do I track my order?",
+    "answer": "Open the tracking link in your shipping confirmation email, or sign in and go to My Orders. Tracking updates may take up to 24 hours to appear after dispatch."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "Select Forgot password on the login page and enter your email. We will send a reset link that is valid for 30 minutes."
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal and Apple Pay. Payment is taken when the order is placed."
+  },
+  {
+    "question": "Can I cancel or change my order?",
+    "answer": "Orders can be cancelled or changed within 1 hour of being placed. After that, the order may already be in packing, so please contact support and we will try to help."
+  }
+]

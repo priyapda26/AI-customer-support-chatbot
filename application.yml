@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: ai-customer-support-chatbot
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/chatbot}
+    username: ${DB_USER:chatbot}
+    password: ${DB_PASSWORD:chatbot}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
+
+app:
+  llm:
+    # mock = canned replies, no API key needed. anthropic = real LLM calls.
+    provider: ${LLM_PROVIDER:mock}
+    api-key: ${ANTHROPIC_API_KEY:}
+    base-url: ${LLM_BASE_URL:https://api.anthropic.com}
+    model: ${LLM_MODEL:claude-sonnet-5-5}
+    max-tokens: 1024
+    timeout-seconds: 30
+    history-messages: 20
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
